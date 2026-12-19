@@ -387,8 +387,8 @@ export async function routeRequest(req, res) {
           "Inspect fillable PDF AcroForm fields (names, types Tx/Btn/Ch/Sig, current values, /Opt dropdowns & flags) ($0.002 Base USDC)",
         bazaarMeta: {
           method: req.method === "POST" ? "POST" : "GET",
-          queryParams: { sample: "true" },
-          bodyParams: { sample: true },
+          queryParams: { mode: "acroform", sample: "true" },
+          bodyParams: { mode: "acroform", format: "pdf", sample: true },
           outputExample: getSampleForms(),
         },
         validateInput: () => {
@@ -419,8 +419,8 @@ export async function routeRequest(req, res) {
           "Diagnose malformed/truncated PDFs, rebuild byte-accurate XRef tables & recover FlateDecode readable text ($0.003 Base USDC)",
         bazaarMeta: {
           method: req.method === "POST" ? "POST" : "GET",
-          queryParams: { sample: "true" },
-          bodyParams: { repair: true, extractText: true, sample: true },
+          queryParams: { mode: "repair-xref", sample: "true" },
+          bodyParams: { mode: "repair-xref", repair: true, extractText: true, sample: true },
           outputExample: getSampleRepair(),
         },
         validateInput: () => {
