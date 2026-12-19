@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/docpulse-x402",
+  "description": "Zero-dependency DOCX/XLSX table extraction, PDF AcroForm field inspection & malformed PDF XRef repair MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/docpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doc.psyverse.fun/mcp"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "docpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure-Node DOCX & XLSX table extraction, PDF AcroForm field inspection, and malformed PDF XRef repair & text recovery API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "docpulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "docx",
+    "xlsx",
+    "pdf",
+    "acroform",
+    "pdf-repair",
+    "table-extraction",
+    "document-parsing",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "author": "Gewenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
