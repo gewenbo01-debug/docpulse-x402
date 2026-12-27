@@ -1,5 +1,7 @@
 # DocPulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-docpulse-x402-100c9c27/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-docpulse-x402-100c9c27)
+
 Zero-dependency pure-Node Microsoft Word (`.docx`) & Excel (`.xlsx`) table extraction, PDF AcroForm field inspection, and malformed PDF XRef repair & text recovery API via Base USDC x402 & Streamable HTTP/stdio MCP.
 
 ## Links
